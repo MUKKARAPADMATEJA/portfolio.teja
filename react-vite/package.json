@@ -1,11 +1,11 @@
 {
-  "name": "editorial-developer-portfolio",
+  "name": "mukkara-padma-teja-portfolio",
   "private": true,
   "version": "1.0.0",
   "type": "module",
   "scripts": {
     "dev": "vite",
-    "build": "vite build",
+    "build": "node build.mjs",
     "preview": "vite preview"
   },
   "dependencies": {
